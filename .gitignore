@@ -309,5 +309,5 @@ Thumbs.db
 *.tmp
 *.temp
 
-# Local AI planning material (not published)
+# Local planning material (not published)
 docs/genai/

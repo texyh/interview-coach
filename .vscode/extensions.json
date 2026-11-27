@@ -25,8 +25,6 @@
 
     // Git and version control
     "mhutchie.git-graph",
-    "GitHub.copilot",
-    "GitHub.copilot-chat",
 
     // Code quality and testing
     "SonarSource.sonarlint-vscode",
