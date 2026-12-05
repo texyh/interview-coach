@@ -14,6 +14,13 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
     <PackageReference Include="xunit" Version="2.5.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />
+    <PackageReference Include="Testcontainers.PostgreSql" Version="3.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AIPA.Domain\AIPA.Domain.csproj" />
+    <ProjectReference Include="..\..\src\AIPA.Application\AIPA.Application.csproj" />
+    <ProjectReference Include="..\..\src\AIPA.Infrastructure\AIPA.Infrastructure.csproj" />
   </ItemGroup>
 
   <ItemGroup>
